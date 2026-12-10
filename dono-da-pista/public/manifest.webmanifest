@@ -1,0 +1,12 @@
+{
+  "name": "Dono da Pista",
+  "short_name": "Dono da Pista",
+  "description": "Idle tycoon de equipe de corrida",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#15171b",
+  "theme_color": "#15171b",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
